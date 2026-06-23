@@ -9,22 +9,21 @@ type DeliveryActivityProps = {
 
 const DeliveryActivity = (props: DeliveryActivityProps, environment: LiveActivityEnvironment) => {
     'widget';
-    const accentColor = environment.colorScheme === 'dark' ? '#FFFFFF' : '#007AFF';
 
     return {
         banner: (
-            <VStack modifiers={[padding({ all: 15 }), containerBackground('#000000', 'widget')]}>
-                <Text>Color Scheme: {environment.colorScheme}</Text>
+            <VStack modifiers={[padding({ all: 5 }), containerBackground('#FF0000', 'widget')]}>
+                <Text>The widget background should be red</Text>
             </VStack>
         ),
 
 
-        compactLeading: <Image systemName="box.truck.fill" color={accentColor} />,
+        compactLeading: <Image systemName="box.truck.fill" />,
         compactTrailing: <Text>{props.etaMinutes} min</Text>,
-        minimal: <Image systemName="box.truck.fill" color={accentColor} />,
+        minimal: <Image systemName="box.truck.fill" />,
         expandedLeading: (
             <VStack modifiers={[padding({ all: 12 })]}>
-                <Image systemName="box.truck.fill" color={accentColor} />
+                <Image systemName="box.truck.fill" />
                 <Text modifiers={[font({ size: 12 })]}>Delivering</Text>
             </VStack>
         ),

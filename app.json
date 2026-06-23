@@ -1,14 +1,14 @@
 {
   "expo": {
-    "name": "expotheme",
-    "slug": "expotheme",
+    "name": "expocontainerbg",
+    "slug": "expocontainerbg",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.denniske1001.expotheme"
+      "bundleIdentifier": "com.denniske1001.expocontainerbg"
     },
     "android": {
       "adaptiveIcon": {
