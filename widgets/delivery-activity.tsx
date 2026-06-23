@@ -1,5 +1,5 @@
 import { Image, Text, VStack } from '@expo/ui/swift-ui';
-import { font, foregroundStyle, padding } from '@expo/ui/swift-ui/modifiers';
+import {containerBackground, font, foregroundStyle, padding } from '@expo/ui/swift-ui/modifiers';
 import { createLiveActivity, type LiveActivityEnvironment } from 'expo-widgets';
 
 type DeliveryActivityProps = {
@@ -13,13 +13,12 @@ const DeliveryActivity = (props: DeliveryActivityProps, environment: LiveActivit
 
     return {
         banner: (
-            <VStack modifiers={[padding({ all: 12 })]}>
-                <Text modifiers={[font({ weight: 'bold' }), foregroundStyle(accentColor)]}>
-                    {props.status}
-                </Text>
-                <Text>Estimated arrival: {props.etaMinutes} minutes</Text>
+            <VStack modifiers={[padding({ all: 15 }), containerBackground('#000000', 'widget')]}>
+                <Text>Color Scheme: {environment.colorScheme}</Text>
             </VStack>
         ),
+
+
         compactLeading: <Image systemName="box.truck.fill" color={accentColor} />,
         compactTrailing: <Text>{props.etaMinutes} min</Text>,
         minimal: <Image systemName="box.truck.fill" color={accentColor} />,

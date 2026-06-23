@@ -1,14 +1,14 @@
 {
   "expo": {
-    "name": "expolive",
-    "slug": "expolive",
+    "name": "expotheme",
+    "slug": "expotheme",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.denniske1001.expolive"
+      "bundleIdentifier": "com.denniske1001.expotheme"
     },
     "android": {
       "adaptiveIcon": {
